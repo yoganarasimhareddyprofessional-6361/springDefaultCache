@@ -1,0 +1,3 @@
+com/yog/test/springjpa/repository/InventoryRepository.class
+com/yog/test/springjpa/entity/Inventory.class
+com/yog/test/springjpa/SpringJpaApplication.class
